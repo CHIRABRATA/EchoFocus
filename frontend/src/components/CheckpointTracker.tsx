@@ -6,8 +6,8 @@ interface Stage {
 
 const STAGES: Stage[] = [
   { id: "CP 0", label: "Hardware Audit & Model Research", status: "done" },
-  { id: "CP 1", label: "Project Foundation & Health API", status: "active" },
-  { id: "CP 2", label: "Video Upload & 16kHz/25FPS Sync", status: "upcoming" },
+  { id: "CP 1", label: "Project Foundation & Health API", status: "done" },
+  { id: "CP 2", label: "Video Upload & 16kHz/25FPS Sync", status: "active" },
   { id: "CP 3", label: "Multi-Face & Lip Tracking", status: "upcoming" },
   { id: "CP 4", label: "AV Speaker Association (TalkNet)", status: "upcoming" },
   { id: "CP 5", label: "AI Voice Separation (Falcon)", status: "upcoming" },
