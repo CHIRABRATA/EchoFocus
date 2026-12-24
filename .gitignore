@@ -1,0 +1,45 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local media, logs, and AI model weights (never commit large binary files)
+logs/
+backend/logs/
+models/*
+!models/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+*.mp4
+*.mov
+*.wav
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.gitkeep
+__init__.py
